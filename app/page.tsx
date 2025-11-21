@@ -3,7 +3,7 @@
 import Footer from '@/components/footer'
 import Hero from '@/components/hero'
 import Navigation from '@/components/navigation'
-import SearchCorpus from '@/components/search-corpus'
+import SearchCorpusAdvanced from '@/components/search-corpus-advanced'
 import { useEffect, useState } from 'react'
 
 export default function Home() {
@@ -100,7 +100,7 @@ export default function Home() {
 						)}
 						{currentPage === 'corpus' && (
 							<div className='animate-in fade-in slide-in-from-top duration-500'>
-								<SearchCorpus />
+								<SearchCorpusAdvanced />
 							</div>
 						)}
 					</div>
